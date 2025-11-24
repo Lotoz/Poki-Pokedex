@@ -1,4 +1,4 @@
-<img src="./main/assets/css/img/icon.jpeg" alt="Poki-Logo" width="200" height="300"> 
+<img src="./assets/css/img/icon.jpeg" alt="Poki-Logo" width="200" height="300"> 
 
 # Poki-Pokedex
 
