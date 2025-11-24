@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POKI - Pokedex</title>
+  <link rel="stylesheet" href="./assets/css/style.css" />
+  <link rel="shortcut icon" href="./assets/img/icon.png" type="image/x-icon" />
+  <link rel="shortcut icon" href="./assets/css/img/icon.jpeg" type="image/x-icon">
+</head>
+
+<body>
+  <div class="tituloPrincipal">
+    <h1 class="titulo"><img class="imagenIcon" src="./assets/css/img/icon.jpeg" alt="pokeboll" width="50" height="70">
+      POKI <img class="imagenPoke" src="./assets/css/img/pokebola.png" alt="pokeboll" width="50" height="42"></h1>
+    <p class="subtitulo">Tu compañero ideal para tus aventuras!</p>
+  </div>
+
+  <div class="buscador">
+    <label for="inputBuscador">¿Cuál es el Pokémon que buscas?</label>
+    <div class="input-container">
+      <input type="text" name="inputBuscador" class="inputEstetica" id="inputBuscador"
+        placeholder="Ingresa el nombre o número" autocomplete="off" />
+      <button class="botonEstetica" id="boton">Buscar</button>
+      <button class="botonEstetica" id="botonAleatorio">Aleatorio</button>
+    </div>
+    <p id="text" class="textError"></p>
+  </div>
+
+  <div class="contenedor">
+    <div class="pokemon">
+      <h2 id="nombrePokemon"></h2>
+      <div class="juegos-container">
+        <h3>Apariciones en juegos:</h3>
+        <div id="juegosApariciones" class="juegos-list"></div>
+      </div>
+      <div class="tipos-container">
+        <h3>Tipos:</h3>
+        <div id="tiposPokemon"></div>
+      </div>
+    </div>
+
+    <div class="imagen">
+      <img id="imagenPokemon" src="" alt="Imagen del Pokémon" />
+      <select id="selectPokemon" class="selectEstetica">
+        <option value="normal">Forma Normal</option>
+        <option value="shiny">✨Forma Shiny✨</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="contenedor2">
+    <div class="info-section fuerte">
+      <h3>Super Efectivo contra:</h3>
+      <div id="stronger"></div>
+    </div>
+
+    <div class="info-section debil">
+      <h3>Débil a:</h3>
+      <div id="weak"></div>
+    </div>
+
+    <div class="info-section resistencia">
+      <h3>Resiste a:</h3>
+      <div id="resistencia"></div>
+    </div>
+
+    <div class="info-section inmune">
+      <h3>Inmune a:</h3>
+      <div id="inmune"></div>
+    </div>
+
+    <div class="info-section ubicacion">
+      <h3>Lo puedes encontrar en:</h3>
+      <div id="regiones"></div>
+    </div>
+  </div>
+
+  <script type="text/javascript" src="./assets/js/script.js"></script>
+</body>
+
+</html>
